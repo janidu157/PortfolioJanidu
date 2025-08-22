@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Janidu's Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      background: #fffaf5;
+      color: #333;
+      overflow-x: hidden;
+    }
+
+    /* HEADER */
+    header {
+      background: linear-gradient(135deg, #6a1b1b, #b71c1c);
+      color: white;
+      padding: 3rem 1rem;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+      letter-spacing: 1px;
+    }
+    header p {
+      margin-top: 0.5rem;
+      font-size: 1.2rem;
+      opacity: 0.9;
+    }
+
+    /* BACKGROUND ANIMATION */
+    .animated-bg {
+      position: relative;
+      background: linear-gradient(-45deg, #ffcc80, #ff7043, #ffd54f, #d32f2f);
+      background-size: 400% 400%;
+      animation: gradientMove 15s ease infinite;
+      z-index: 1;
+    }
+    @keyframes gradientMove {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    section {
+      max-width: 1000px;
+      margin: 2rem auto;
+      padding: 2rem;
+      position: relative;
+      z-index: 2;
+    }
+    h2 {
+      text-align: center;
+      margin-bottom: 2rem;
+      font-size: 2rem;
+      color: #6a1b1b;
+      position: relative;
+    }
+    h2::after {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 4px;
+      background: #ffb300;
+      margin: 0.5rem auto 0;
+      border-radius: 2px;
+    }
+
+    /* ABOUT */
+    #about p {
+      text-align: center;
+      max-width: 750px;
+      margin: 0 auto;
+      font-size: 1.1rem;
+      line-height: 1.7;
+      color: #4e342e;
+    }
+
+    /* PROJECTS */
+    .projects {
+      display: grid;
+      gap: 1.5rem;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    }
+    .card {
+      background: #fffdf8;
+      border-radius: 12px;
+      padding: 1.5rem;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s, box-shadow 0.3s;
+      border-top: 5px solid #ff7043;
+    }
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 6px 18px rgba(0,0,0,0.2);
+    }
+    .card h3 {
+      margin-top: 0;
+      color: #b71c1c;
+    }
+    .card p {
+      color: #5d4037;
+    }
+    .card a {
+      display: inline-block;
+      margin-top: 1rem;
+      background: linear-gradient(135deg, #ffb300, #ff7043);
+      color: white;
+      padding: 0.6rem 1.2rem;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: background 0.3s;
+    }
+    .card a:hover {
+      background: linear-gradient(135deg, #b71c1c, #ffb300);
+    }
+
+    /* FOOTER */
+    footer {
+      background: linear-gradient(135deg, #b71c1c, #6a1b1b);
+      color: white;
+      padding: 2rem 1rem;
+      text-align: center;
+      margin-top: 3rem;
+    }
+    footer p {
+      margin: 0 0 1rem 0;
+      font-size: 1.1rem;
+    }
+    footer a {
+      margin: 0 15px;
+      color: gold;
+      text-decoration: none;
+      font-weight: bold;
+      transition: opacity 0.3s;
+    }
+    footer a:hover {
+      opacity: 0.7;
+    }
+  </style>
+</head>
+<body>
+  <!-- HEADER -->
+  <header>
+    <h1>R.M. Janidu Chamupathi Senarathna</h1>
+    <p>Computer Science Student | Web Developer | Innovator</p>
+  </header>
+
+  <!-- CONTENT WITH ANIMATED BACKGROUND -->
+  <div class="animated-bg">
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About Me</h2>
+      <p>
+        I’m a first-year Computer Science student at SLIIT, passionate about coding, 
+        problem-solving, and building impactful projects. 
+        I enjoy working with web technologies, IoT systems, and technical leadership roles.
+      </p>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2>Projects</h2>
+      <div class="projects">
+        <div class="card">
+          <h3>Yahtzee Web Version</h3>
+          <p>A two-player browser-based version of the Yahtzee dice game with AI opponent.</p>
+          <a href="#">View Project</a>
+        </div>
+        <div class="card">
+          <h3>Gen Z NexLift</h3>
+          <p>A real-time responsive elevator system using PIR sensors & stepping motors.</p>
+          <a href="#">View Project</a>
+        </div>
+        <div class="card">
+          <h3>Inspira Event</h3>
+          <p>Technical Head & Frontend Developer — led technical operations and built the official website.</p>
+          <a href="#">View Project</a>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>Connect with me</p>
+    <a href="mailto:janidu@example.com">Email</a>
+    <a href="https://github.com/your-github" target="_blank">GitHub</a>
+    <a href="https://linkedin.com/in/your-linkedin" target="_blank">LinkedIn</a>
+  </footer>
+</body>
+</html>
